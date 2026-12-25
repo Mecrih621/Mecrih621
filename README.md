@@ -1,16 +1,14 @@
-## Hi there 👋
+# Howdy, I'm Mecrih621
 
-<!--
-**Mecrih621/Mecrih621** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder who is into cooking
 
-Here are some ideas to get you started:
+> Enjoy the process. | CS student | Ruby
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+Python & SQL, Haskell, Rust & Linux, Java & Kotlin, Elixir.
+
+**Any fun fact?**
+I once fixed a bug by deleting code.
+
+**What do you do outside of code?**
+Big on film photography. Collecting hobbies faster than time.
